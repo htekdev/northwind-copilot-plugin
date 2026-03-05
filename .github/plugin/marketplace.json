@@ -1,0 +1,19 @@
+{
+  "name": "northwind-copilot-plugin",
+  "owner": {
+    "name": "northwind-traders",
+    "email": "platform-engineering@northwind-traders.com"
+  },
+  "metadata": {
+    "description": "Enforces and enables Northwind Traders DevOps standards through Copilot skills, MCP tools, and governance hooks.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "northwind-copilot-plugin",
+      "description": "DevOps standards enforcement and enablement for Northwind Traders",
+      "version": "0.1.0",
+      "source": "."
+    }
+  ]
+}

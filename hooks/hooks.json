@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "./hooks/scripts/enforce-standards.sh",
+        "powershell": "powershell -ExecutionPolicy Bypass -File hooks/scripts/enforce-standards.ps1",
+        "timeoutSec": 15
+      }
+    ],
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "./hooks/scripts/session-check.sh",
+        "powershell": "powershell -ExecutionPolicy Bypass -File hooks/scripts/session-check.ps1",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

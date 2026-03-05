@@ -1,0 +1,15 @@
+{
+  "name": "northwind-copilot-plugin",
+  "description": "Copilot plugin that enforces and enables Northwind Traders DevOps standards. Provides skills for CI/CD knowledge, MCP tools for workflow scaffolding, and hooks for standards enforcement.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Northwind Traders Platform Engineering",
+    "url": "https://github.com/northwind-traders"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/northwind-traders/northwind-copilot-plugin",
+  "keywords": ["copilot", "plugin", "devops", "ci-cd", "standards", "northwind"],
+  "skills": "skills/",
+  "hooks": "hooks/hooks.json",
+  "mcpServers": ".mcp.json"
+}
